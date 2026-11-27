@@ -1,0 +1,112 @@
+PART D: CASH FLOW
+
+MONTHLY CASH FLOW STATEMENT
+* Show only future numbers, not past
+* Show only cash, not the value of other items
+* Round off numbers to the nearest dollar. Example: $232, not $231.69
+
+see footnotes below
+
+1
+
+Month 1
+
+Month 2
+
+Month 3
+
+Month 4
+
+Month 5
+
+Month 6
+
+Month 7
+
+Month 8
+
+Month 9
+
+Month 10
+
+Month 11
+
+Month 12
+
+TOTAL
+
+Beginning Cash *1
+
+CASH IN
+2
+
+Equity *2
+
+3
+
+Sales
+
+4
+
+Other Revenue
+
+5
+
+Loans *3
+
+6
+
+Total Cash In
+(add 2 thru 5)
+
+CASH OUT
+7
+
+Inventory/Materials
+
+8
+
+Equipment/Sales
+
+9
+
+Business Rent
+
+10
+
+Employees Salaries
+
+11
+
+Marketing
+
+12 Other
+13
+
+Loan Payments *4
+
+14
+
+Owner's Salary
+
+15
+
+Total Cash Out
+(add lines 7 thru 14)
+
+16
+
+Ending Cash *5
+
+*1 Beginning Cash for Month 1 is the cash you have right now to put into the bisiness.
+*2 Equity is money you, the Owner or others put into the business, which does not have to be repaid (at least not in the short-term).
+*3 Include tha amount of the mocroenterprise loan for which you are applying.
+*4 Do not include the monthly payment amount for the microenterprise loan, since you might not know how much it is.
+*5 To calculate the Ending Cash, add Beginning Cash (line 1) and Total Cash In (line 6), then substract Total Cash Out (line 15).
+Note: The Ending Cash of one month becomes the Beginning Cash for the next month.
+
+12
+
+6/16/08
+
+

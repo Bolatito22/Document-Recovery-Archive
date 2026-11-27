@@ -1,0 +1,6 @@
+doc_id,page,method,verified_by,verified_date,words_on_page,error_count,overall_quality,notes
+665.pdf,1,pdftotext,Nina,2026-11-27,131,0,usable as is,Nothing
+53.pdf,1,pdftotext,Nina,2026-11-27,300,3,usable with fixes,"I confirm the mistake, some headlines are missing, and typo. All 4 is I only confirm 2. ; 1 suspected error(s) rejected after checking"
+971.pdf,1,tesseract,Nina,2026-11-27,88,7,unusable,I think big bold graphic posters are more difficult to read?
+940.pdf,1,tesseract,Nina,2026-11-27,300,9,usable with fixes,The original page is kind of difficult to read ; 1 suspected error(s) rejected after checking
+859.pdf,1,tesseract,Nina,2026-11-27,600,5,unusable,"This page is not readable/extractable at all; 860.pdf is byte-identical (same SHA-256), so this result applies to it too"

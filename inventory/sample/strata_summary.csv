@@ -1,0 +1,10 @@
+﻿stratum,files_in_archive,files_sampled,selection_rule
+duplicate_pair,2,2,byte-identical duplicate (same SHA-256) - tests duplication/version control
+metadata_anomaly,2,2,pdfinfo error or missing creation date
+very_long,3,1,very long document (>150 pages) - page-sample for extraction
+form_or_javascript,12,3,interactive form (XFA/AcroForm) or JavaScript - preservation risk
+scanned_no_text_layer,138,8,no fonts = no text layer (likely scan) - needs OCR
+untagged_other_production,41,5,"untagged, born-digital, non-Word production (macOS, Distiller, Ghostscript, etc.)"
+word_2007_2016,245,4,"tagged Word export, older Office versions"
+word_365,269,4,"tagged Word export, Office/Microsoft 365"
+other_tagged,6,1,"other tagged production (Excel, PowerPoint, ArcMap, InDesign, PDFMaker...)"
