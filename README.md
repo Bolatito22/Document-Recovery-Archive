@@ -6,7 +6,7 @@ Course project for ENGL 5290 (Content Strategy), Iowa State University. The sour
 
 ## Team and scope
 
-- **Team:** Nina, Sharon and Tito (Bolatito Abolade). Each member was assigned 10 of the 30 sample files, ran the extraction and OCR on them, and verified pages by hand. Everyone contributed to the sampling, database, scripts and documentation, as the Git history shows.
+- **Team:** Nina, Sharon and Tito. Each member was assigned 10 of the 30 sample files, ran the extraction and OCR on them, and verified pages by hand. Everyone contributed to the sampling, database, scripts and documentation, as the Git history shows.
 - **Archive:** 718 PDFs (6,078 pages) of village records: agendas, minutes, notices, forms, plans, reports, budgets and a map.
 - **Date range:** embedded creation dates run from 2005 to 2023, with most files from 2014 to 2023. One file has no creation date.
 - **Sample:** 30 files chosen by a stratified, maximum-variation method (see `docs/sampling.md`). The sample deliberately over-represents unusual files, so its percentages describe the sample only, not all 718 files.
