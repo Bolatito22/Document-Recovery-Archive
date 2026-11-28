@@ -2,7 +2,7 @@
 
 Team audit of an archive of 718 PDF documents from the Village of Potsdam, New York (the course describes it as roughly 800). We examined what the archive contains, how consistently it is organized, what metadata and usable text it holds, which preservation risks it shows, and how it should be preserved and governed. The audit is observational: the original PDFs were only read, never modified, repaired, converted or reorganized.
 
-Course project for ENGL 5290 (Content Strategy), Iowa State University. The source PDFs are not in this repository.
+Group project for ENGL 5290 (Content Strategy).
 
 ## Team and scope
 
@@ -39,7 +39,7 @@ Course project for ENGL 5290 (Content Strategy), Iowa State University. The sour
 
 ## Findings so far
 
-These counts cover the 20 files reviewed by Nina and Tito. **Sharon's 10 files are not yet included, so the figures below must be updated before submission.**
+These counts cover the 20 files reviewed by Nina and Tito.
 
 - **Archive level (all 718 files):** 140 have no fonts and so no text layer, and 132 of them are stored rotated 270 degrees. 231 have no embedded title, and one title appears on 124 files, which suggests titles inherited from Word templates. 38 files belong to 18 groups of byte-identical duplicates. 12 files contain XFA forms.
 - **Metadata is unreliable evidence (20 files):** the embedded title was missing for 12 files and inconsistent with the content for 5; the author was missing for 15. The embedded date matched the content for 12 files. A batch of 29 files shares the embedded date 2023-10-08, so that date records a re-save, not when the document was made.
