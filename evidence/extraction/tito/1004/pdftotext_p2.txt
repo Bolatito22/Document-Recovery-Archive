@@ -1,0 +1,53 @@
+The sources of drinking water (both tap and bottled water) include rivers, lakes, streams, ponds, reservoirs, springs, and
+wells. As water travels over the surface of the land or through the ground, it dissolves naturally-occurring minerals and in some
+cases radioactive material, and can pick up substances resulting from the presence of animals or from human activities.
+Contaminants that may be present in source water include: microbiological , inorganic; pesticides and herbicides; organic chemicals
+or radioactive.
+In order to ensure tap water is safe to drink, the State and EPA prescribe regulations which limit the amount of certain contaminants
+in water provided by public water systems. The State Health Dept.’s. and the EPA’s regulations establish limits for contaminants in
+bottled water which must provide the same protection for public health.
+The Potsdam Water Treatment Plant tests its water under guidelines from the New York State Dept. of Health. The tests
+performed, frequency of tests, and results are available in Table 1. We are pleased to report that most tests are within the required parameters, and the water continues to be safe to drink. We report all samples in the interest of providing complete data.
+Some of the terms and units may be unfamiliar. Most parameters are measured in mg/L, which is milligrams per liter. This is
+identical to the old system of ppm, or parts per million, which is one part contaminant in one million parts of water. Some contaminants are measured in ug/L, which is micrograms per liter. This is equal to 1/1000 of a mg/L or ppm, or one part contaminant per
+billion parts of water.
+Although the presence of contaminants in drinking water does not necessarily pose a health risk, for each hazardous or
+potentially hazardous contaminant, a maximum safe level has been established. This is known as MCL which stands for the
+Maximum Contaminant Level, which is the highest level of a contaminant allowed in drinking water. To provide a margin of safety,
+we treat our water to comply as closely as our abilities allow, to a Maximum Contaminant Level Goal (MCLG). This is the level of a
+contaminant in drinking water below which there is no known or expected risk to health.
+There is convincing evidence that the addition of a disinfectant is necessary for control of microbial contaminants. We
+disinfect our finished water with sodium hypochlorite, which provides a Free Chlorine Residual. The maximum and minimum
+amount of disinfectant is regulated. The Maximum Residual Disinfectant Level (MRDL) is the maximum amount allowed. The
+maximum and minimum dosing for disinfection with sodium hypochlorite is 4.0 mg/L and 0.2 mg/L respectively at entry point.
+The Village of Potsdam uses an adjustable target of 1.2 mg/L Free Chlorine Residual depending on several factors.
+Violations: In accordance with Subpart 5.1 of NYS Sanitary Code, 10 NYCRR Part 5, The Village of Potsdam during the year 2021
+had no violations.
+Detected Contaminants:
+Turbidity: Turbidity is a measure of the cloudiness of the water. We monitor it because it is a good indicator of the effectiveness
+of our filtration system. Our highest single distribution system turbidity measurement for the year occurred on January 20, 2021;
+(0.95) NTU. State regulations require the monthly average of the results of all distribution samples must always be less than
+5.0 NTU. Our average was 0.27 NTU. The regulations also require that 95% of the filter effluent turbidity samples collected have
+measurements below 0.3 NTU. 99.99% of our filter effluent test results were less than 0.3 NTU.
+Lead and Copper: Lead and copper detected in residential samples generally occurs because of corrosion in the home plumbing
+system, and the erosion of natural deposits. Because we add corrosion control treatment at our plant, results of tests performed
+In 2021 indicated that no residences had elevated lead or copper levels. Infants and young children are typically more vulnerable to
+lead in drinking water than the general population. It is possible that lead levels in your home may be higher than at other homes in
+the community because of materials used in your home’s plumbing. If you are concerned about elevated lead levels in your home’s
+water, you may wish to have your water tested and flush your tap for 30 seconds to two minutes before using tap water. Copper
+is an essential nutrient, but some people who drink water containing copper in excess of the action level over a relatively short
+amount of time could experience gastrointestinal distress. Some people who drink water containing copper in excess of the action
+level over many years could suffer liver or kidney damage. People with Wilson’s Disease should consult their personal doctor.
+Additional information is available from the Safe Drinking Water Hotline (800-426-4791).
+Fluoride: Fluoride is added to the water at our plant to enhance dental health. The highest level recorded was 0.94 mg/L on
+August 26, 2021. This reading did not exceed the regulatory limit of 2.2 mg/L. Our target concentration for fluoride in 2021 was
+0.70 mg/L. Some people who drink water containing fluoride in excess of the MCL over many years could develop bone disease,
+including pain and tenderness of the bones. Children may get mottled teeth.
+Our system is one of the many water systems in New York State that provides drinking water with a controlled, low level
+of fluoride for consumer dental protection. According to the United States Centers for Disease Control, fluoride is very effective
+in preventing cavities when present in drinking water at an optimal range from 0.5 to 0.9 mg/L (parts per million). To ensure that
+the fluoride supplement in your water provides optimal dental protection, the State Dept. of Health requires that we monitor
+fluoride levels on a daily basis. During 2021 monitoring showed fluoride levels in your water were in the optimal range 85%
+of the time. None of the monitoring results showed fluoride levels that approach the 2.2 mg/L MCL for fluoride.
+
+

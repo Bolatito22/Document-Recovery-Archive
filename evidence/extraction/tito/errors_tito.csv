@@ -1,0 +1,27 @@
+doc_id,page,method,error_type,extracted_text,correct_text,severity,notes
+56.pdf,1,pdftotext,reading order,"Confidential Disclosure ... [Part of Investigatory Files appears later, after Title]",Confidential Disclosure and Part of Investigatory Files on the same line,minor,flagged by Claude; Tito to confirm
+56.pdf,1,pdftotext,reading order,"__________ lines listed before the option labels (Approved, Denied, ...)",each blank beside its own option label,minor,flagged by Claude; Tito to confirm
+56.pdf,1,pdftotext,reading order,Title / (gap) / Part of Investigatory Files / ____,Title followed by its blank line,minor,flagged by Claude; Tito to confirm
+1104.pdf,1,pdftotext,table/columns,"School, Location, Date Graduated, Degree, Position, Year, Supervisor, then WORK EXPERIENCE, Company Name","Education: School, Location, Date Graduated, Degree. Work Experience: Company Name, Position, Year, Supervisor",changes meaning,flagged by Claude; Tito to confirm
+1104.pdf,1,pdftotext,reading order,"PHONE, EMERGENCY CONTACT, ZIP CODE, EMAIL ADDRESS","ZIP CODE belongs on the CITY/STATE row, not the PHONE row",minor,flagged by Claude; Tito to confirm
+1104.pdf,1,pdftotext,reading order,"Have you ever been convicted...? If Yes, please explain: Yes No",Yes/No beside the question; explanation box below,minor,flagged by Claude; Tito to confirm
+1104.pdf,1,pdftotext,missing text,Yes / No (no checkbox symbols),Yes [ ]  No [ ] with checkboxes,minor,flagged by Claude; Tito to confirm
+492.pdf,1,pdftotext,reading order,1. (blank line) ROLL CALL:,1.  ROLL CALL: on one line,minor,flagged by Claude; Tito to confirm
+885.pdf,1,pdftotext,missing text,DRAF (twice),"DRAFT (large italic display text, once at top and once at bottom)",changes meaning,flagged by Claude; Tito to confirm
+885.pdf,1,pdftotext,missing text,Mark Murray ... Tarik Ait Maatallah with no gap,Blank line separating the four officials from the other members,minor,flagged by Claude; Tito to confirm
+885.pdf,1,pdftotext,other,(not extracted: committee members are listed with no heading levels),Bold title and subheadings,minor,flagged by Claude; Tito to confirm
+1004.pdf,1,pdftotext,missing text,Inactive Hazardous Waste Sites,Inactive - Hazardous Waste Sites (hyphen at a line break dropped),minor,flagged by Claude; Tito to confirm
+1004.pdf,1,pdftotext,other,"(not extracted: bold subheads, underlines, small-capital title, live links)",Formatting and hyperlinks on the page,minor,flagged by Claude; Tito to confirm
+70.pdf,1,tesseract,extra/garbage text,AGENDA - REGULAR MEETING 1,"Page number 1 at top right, separate from the title",minor,flagged by Claude; Tito to confirm
+70.pdf,1,tesseract,character misread,"1, APPROVAL OF MINUTES:",1. APPROVAL OF MINUTES:,minor,flagged by Claude; Tito to confirm
+70.pdf,1,tesseract,character misread,Go,3.,minor,flagged by Claude; Tito to confirm
+70.pdf,1,tesseract,character misread,"4, ADMINISTRATOR'S COMMENTS:",4. ADMINISTRATOR'S COMMENTS:,minor,flagged by Claude; Tito to confirm
+654.pdf,1,tesseract,character misread,L5 October 2018,15 October 2018,changes meaning,flagged by Claude; Tito to confirm
+654.pdf,1,tesseract,character misread,per 8168-22 of the Village Code,per §168-22 of the Village Code,changes meaning,flagged by Claude; Tito to confirm
+654.pdf,1,tesseract,extra/garbage text,Phone (315) 265-4620 = Fax,Phone (315) 265-4620   Fax,minor,flagged by Claude; Tito to confirm
+654.pdf,1,tesseract,extra/garbage text,Raymond St. Area 2 (River) | Wednesday,Raymond St. Area 2 (River)   Wednesday,minor,flagged by Claude; Tito to confirm
+654.pdf,1,tesseract,extra/garbage text,CLS # ~ “,"(signature of Jim Corbett, an image)",minor,flagged by Claude; Tito to confirm
+654.pdf,1,tesseract,missing text,(nothing),"Village seal: VILLAGE OF POTSDAM, INCORPORATED 1831",minor,flagged by Claude; Tito to confirm
+33.pdf,12,tesseract,character misread,"i  $9,800  $11,170","1  $9,800  $11,170",minor,flagged by Claude; Tito to confirm
+33.pdf,12,tesseract,character misread,"R)  $23,400  $27,010","5  $23,400  $27,010",changes meaning,flagged by Claude; Tito to confirm
+33.pdf,12,tesseract,missing text,(nothing),Printed page number 8 at bottom of page,minor,flagged by Claude; Tito to confirm
