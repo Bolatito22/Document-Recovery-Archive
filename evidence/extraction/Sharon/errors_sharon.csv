@@ -1,0 +1,4 @@
+﻿doc_id,page,method,error_type,extracted_text,correct_text,severity,notes
+1007.pdf,1,tesseract,noise (header stamp),Keceved 7 1% [poo,"unknown, check the page image",minor,"Top of page 1, likely a received stamp. Check the image."
+1007.pdf,1,tesseract,misread characters (numeric),Equipment A1210.200 0 0 0 0 0 Q Fos,"unknown, check the page image",major,"Line of figures ends in 'Q Fos', where a percentage was probably expected. Check against the scan."
+1109.pdf,5,tesseract,misread characters (text),"Marketing - sign A1910.488 0 6,000 0 0 - QO: FERRER","unknown, check the page image",minor,Trailing text may be a handwritten or stamped note. Check the image.

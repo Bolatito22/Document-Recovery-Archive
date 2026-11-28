@@ -1,0 +1,125 @@
+Village of Potsdam
+
+Regional Economic Outlook & Market Analysis
+
+BASIC DEMOGRAPHIC INDICATORS
+The percent change in basic demographic indicators from 2000 to 2010 for the Potsdam Study Area, St.
+Lawrence County, New York State, and the U.S. are represented in the table below. While the Potsdam
+Study Area and St. Lawrence County experienced decreses in population, the number of households and
+the number of families increased slightly. This anomally occurs due to a decrease in the average
+household size, which has decreased by 4.18% in the Potsdam Study Area over the past ten years. As the
+average household size decreases, the diminishing population becomes divided up into more and more
+households and families that are being created with fewer people. Meanwhile, in the State and nation,
+population, households and families all increased, while the average household size remained constant.
+Owner-occupied housing units increased slightly in the Potsdam Study Area as well as in the County and
+State. The U.S. saw a substantial increase in the number of owner-occupied housing units (10.10%) and
+the number of renter-occupied units (11.86%). The number of renter-occupied housing units also
+increased in the reference geographies, but at a lower rate. Median age increased in each of the
+geographies, with the greatest increase occurring in St. Lawrence County (6.50%). Median household
+income also increased significantly with a range of 24.35% in St. Lawrence County to 33.38% in New York
+State.
+Summary
+
+% Change 2000-2010 Basic Demographic Indicators
+Potsdam Study Area St. Lawrence County
+
+NYS
+
+U.S.
+
+Population
+
+-1.65%
+
+-1.95%
+
+2.99%
+
+10.59%
+
+Households
+
+1.50%
+
+1.71%
+
+2.87%
+
+10.69%
+
+Families
+
+0.22%
+
+0.61%
+
+1.74%
+
+9.12%
+
+Average Household Size
+
+-4.18%
+
+-4.42%
+
+0.00%
+
+0.00%
+
+Owner-Occupied Housing Units
+
+1.64%
+
+1.13%
+
+2.13%
+
+10.10%
+
+Renter-Occupied Housing Units
+
+1.28%
+
+3.12%
+
+3.70%
+
+11.86%
+
+Median Age
+
+6.32%
+
+6.50%
+
+5.01%
+
+4.82%
+
+Median Household Income
+
+30.71%
+
+24.35%
+
+33.38%
+
+29.12%
+
+Source: ESRI, Camoin Associates
+
+The demographic statistics for Potsdam Study Area show an increase from 2000-2010, however, this
+trend is projected to reverse in the next five years. A decline is projected in the population over the next
+five years, as well as a decrease in the number of households and families. The median age for the area
+has increased in the last ten years and is expected to increase again in the next five, however it is
+significantly lower than the U.S. median (37 years old in 2010). This is due to the fact that there are two
+colleges within the Study Area. College students are included in population counts and other indicators
+such as households, families, average household size. Median household income for 2010 was $43,354,
+which is lower than the State ($58,128) and national ($54,442) medians.
+
+Camoin Associates
+
+P a g e |4
+
+

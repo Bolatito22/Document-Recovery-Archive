@@ -1,0 +1,202 @@
+Village of Potsdam
+
+Regional Economic Outlook & Market Analysis
+
+Potsdam Study Area Retail Sales Leakage (2010)
+Demand (Retail Supply (Retail
+Industry Group
+Retail Gap*
+Potential)
+Sales)
+Furniture & Home Furnishings Stores (NAICS 442)
+
+$5,857,320
+
+$3,498,213 $2,359,107
+
+Furniture Stores (NAICS 4421)
+
+$4,101,506
+
+$3,025,210 $1,076,296
+
+Home Furnishings Stores (NAICS 4422)
+
+$1,755,814
+
+$473,003 $1,282,811
+
+Electronics & Appliance Stores (NAICS 443/NAICS 4431)
+
+$5,303,324
+
+$3,105,182 $2,198,142
+
+Food & Beverage Stores (NAICS 445)
+
+$45,959,445
+
+$40,316,199 $5,643,246
+
+$43,595,112
+
+$36,607,548 $6,987,564
+
+Grocery Stores (NAICS 4451)
+Specialty Food Stores (NAICS 4452)
+Beer, Wine, and Liquor Stores (NAICS 4453)
+
+$610,829
+
+$931,169
+
+-$320,340
+
+$1,753,504
+
+$2,777,482 -$1,023,978
+
+Health & Personal Care Stores (NAICS 446/NAICS 4461)
+
+$9,902,508
+
+$9,976,265
+
+Clothing and Clothing Accessories Stores (NAICS 448)
+
+$6,753,929
+
+$1,315,858 $5,438,071
+
+$4,700,312
+
+$823,792 $3,876,520
+
+Clothing Stores (NAICS 4481)
+Shoe Stores (NAICS 4482)
+
+$983,796
+
+$436,041
+
+-$73,757
+
+$547,755
+
+Jewelry, Luggage, and Leather Goods Stores (NAICS 4483)
+
+$1,069,821
+
+$56,025 $1,013,796
+
+Sporting Goods, Hobby, Book, and Music Stores (NAICS 451)
+
+$3,731,417
+
+$2,012,122 $1,719,295
+
+Sporting Goods/Hobby/Musical Instrument (NAICS 4511)
+
+$1,775,109
+
+$1,180,364
+
+Book, Periodical, and Music Stores (NAICS 4512)
+
+$1,956,308
+
+$831,758 $1,124,550
+
+$14,780,595
+
+$19,531,948 -$4,751,353
+
+Department Stores Excluding Leased Depts. (NAICS 4521)
+
+$10,565,602
+
+$8,984,877 $1,580,725
+
+Other General Merchandise Stores (NAICS 4529)
+
+$4,214,993
+
+$10,547,071 -$6,332,078
+
+$5,151,001
+
+$2,141,549 $3,009,452
+
+General Merchandise Stores (NAICS 452)
+
+Miscellaneous Store Retailers (NAICS 453)
+Florists (NAICS 4531)
+Office Supplies, Stationery, and Gift Stores (NAICS 4532)
+Used Merchandise Stores (NAICS 4533)
+
+$694,194
+$2,592,717
+
+$314,167
+
+$594,745
+
+$380,027
+
+$519,731 $2,072,986
+
+$275,732
+
+$295,715
+
+-$19,983
+
+$1,588,358
+
+$1,011,936
+
+$576,422
+
+$28,038,976
+
+$24,757,433 $3,281,543
+
+Full-Service Restaurants (NAICS 7221)
+
+$13,842,973
+
+$8,211,067 $5,631,906
+
+Limited-Service Eating Places (NAICS 7222)
+
+$11,626,422
+
+$14,790,449 -$3,164,027
+
+Special Food Services (NAICS 7223)
+
+$1,695,444
+
+$833,847
+
+$861,597
+
+$874,137
+
+$922,070
+
+-$47,933
+
+Other Miscellaneous Store Retailers (NAICS 4539)
+Food Services & Drinking Places (NAICS 722)
+
+Drinking Places - Alcoholic Beverages (NAICS 7224)
+Source: ESRI, Camoin Associates
+
+*A positive retail gap indicates sales leakage. A negative retail gap indicates a surplus.
+
+Camoin Associates
+
+P a g e | 11
+
+

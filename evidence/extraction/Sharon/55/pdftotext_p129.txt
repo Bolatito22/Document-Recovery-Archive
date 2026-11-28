@@ -1,0 +1,124 @@
+Village of Potsdam
+
+Regional Economic Outlook & Market Analysis
+
+High School Graduate with 32.8% of residents over 25 falling into that group. St. Lawrence County,
+however, has a higher percentage of the population in this category with 39.7% of the population having
+graduated from high school. In New York State and the U.S., High School Graduate is again the largest
+category, but at slightly lower levels comprising 28.9% and 29.6% of the population respectively. While
+the presence of instutitutions of higher education in the Potsdam Study Area likely have a positive effect
+on the educational attainment levels of residents, it is important to note that college students are not
+included in this analysis unless they are over age 25. The data indicate that despite two SUNY
+establishments, Clarkson University, and St. Lawrence Univeristy in the Potsdam Study Area, there are
+still significant portions of the population that have received no college education. Combined, the first
+two categories of educational attainment (No High School Diploma and High School Graduate), comprise
+over 40% of the population age 25 or older in the Potsdam Study Area. This amount is similar to the
+State and U.S. which have approximately 44% of the population in these first two categories of
+educational attainment. St. Lawrence County, however, has nearly 54% of their population having
+achieved a high school diploma or less.
+Potsdam Study Area 2010 Population 25+ by Educational Attainment
+Potsdam
+St. Lawrence
+New York
+Education Level
+Study Area
+County
+State
+No High School Diploma
+8.7%
+14.1%
+15.1%
+
+U.S.
+14.8%
+
+High School Graduate
+
+32.8%
+
+39.7%
+
+28.9%
+
+29.6%
+
+Some College, No Degree
+
+13.1%
+
+14.1%
+
+15.0%
+
+19.9%
+
+Associate Degree
+
+12.0%
+
+11.5%
+
+8.3%
+
+7.7%
+
+Bachelor's Degree
+
+14.5%
+
+10.6%
+
+18.6%
+
+17.7%
+
+Graduate/Professional Degree
+
+18.8%
+
+10.0%
+
+14.0%
+
+10.4%
+
+Total
+
+15,379
+
+71,570
+
+13,040,940
+
+205,370,648
+
+Source: ESRI, Camoin Associates
+
+TAPESTRY SEGMENTATION ANALYSIS
+In addition to basic demographic data analysis, another useful tool in determining the characteristics of
+a particular Study Area is to conduct a market segmentation analysis. Market segmentation is defined as
+the classification of consumer spending patterns according to demographic, socioeconomic, housing,
+and lifestyle characteristics. This analysis is based on the understanding that people with similar
+demographic characteristics, media preferences, and inclinations toward certain lifetstlyes will exhibit
+similar spending habits. Businesses utilize market segmentation analysis to identify their best markets,
+measure the potential demand for new products or services, and serve their markets more effectively.3
+The table below shows the five largest tapestry segments as identified by ESRI in the Potsdam Study
+Area, followed by a brief description of each segment. These tapestry segments are the largest in terms
+of the percentage of households which fall within them based on their characteristics and preferences.
+Thirty percent of all residents fall into one of two tapestry segments according to ESRI: College Towns
+and Midlife Junction. As shown, the top five tapestry segments make up nearly 65% of the Potsdam
+Study Area Market, providing a large window into local consumer characteristics and preferences.
+
+3
+
+Market segmentation data for the Study Area was obtained from ESRI’s ‘Community Tapestry’ segmentation
+model. It is important to recognize that the classifications and labels for defined market segments are
+generalizations. The descriptions of each segment are based on comparisons with the U.S. as a whole and reflect
+the propensity of households within that segment to exhibit certain demographic, lifestyle, and consumer
+characteristics relative to the overall population. Nevertheless, market segmentation analysis can provide a useful
+perspective in understanding existing and potential customers residing within a defined area.
+Camoin Associates
+
+P a g e |6
+
+

@@ -1,0 +1,56 @@
+Conservation Plant Characteristics for ScientificName (CommonNa...
+
+of 3
+
+EN
+
+Seedling Vigor
+Small Grain
+
+Vegetative Spread Rate
+
+Suitability/Use
+Berry/Nut/Seed Product
+Christmas Tree Product
+Fodder Product
+Fuelwood Product
+Lumber Product
+
+Naval Store Product
+Nursery Stock Product
+Palatable Browse Animal
+Palatable Graze Animal
+Palatable Human
+
+Post Product
+
+Protein Potential
+Pulpwood Product
+Veneer Product
+
+Medium
+No ,
+
+Moderate
+
+No
+No
+No
+None
+No
+No
+No
+
+No
+No
+
+No
+No
+
+http://plants.usda.gov/java/charProfile?symbol=CAHE2
+
+Time Generated; 01/28/2008 09:16 AM MST
+
+bs
+
+1/28/2008 11:35 AM

@@ -1,0 +1,192 @@
+Village of Potsdam
+
+Regional Economic Outlook & Market Analysis
+
+Potsdam Study Area Retail Opportunities
+25%
+Study Area
+Retail Category by NAICS Code
+Recapture
+Retail Gap
+Rate
+
+National
+Average
+Sales
+
+# of
+Potential
+Businesses
+
+Furniture & Home Furnishings Stores (NAICS 442)
+
+$2,359,107
+
+$589,777
+
+$833,640
+
+0.71
+
+Furniture Stores (NAICS 4421)
+
+$1,076,296
+
+$269,074
+
+$1,143,612
+
+0.24
+
+Home Furnishings Stores (NAICS 4422)
+
+$1,282,811
+
+$320,703
+
+$595,504
+
+0.54
+
+Electronics & Appliance (NAICS 443/NAICS 4431)
+
+$2,198,142
+
+$549,536
+
+$685,129
+
+0.80
+
+Grocery Stores (NAICS 4451)
+
+$6,987,564
+
+$1,746,891
+
+$3,675,638
+
+0.48
+
+Clothing Stores (NAICS 4481)
+
+$3,876,520
+
+$969,130
+
+$632,946
+
+1.53
+
+Shoe Stores (NAICS 4482)
+
+$547,755
+
+$136,939
+
+$414,769
+
+0.33
+
+Jewelry, Luggage, and Leather Goods (NAICS 4483)
+
+$1,013,796
+
+$253,449
+
+$333,652
+
+0.76
+
+Sporting Goods/Hobby/Musical (NAICS 4511)
+
+$594,745
+
+$148,686
+
+$219,322
+
+0.68
+
+Book, Periodical, and Music Stores (NAICS 4512)
+
+$1,124,550
+
+$281,138
+
+$681,063
+
+0.41
+
+Department Stores (NAICS 4521)
+
+$1,580,725
+
+$395,181
+
+$6,029,915
+
+0.07
+
+Florists (NAICS 4531)
+
+$380,027
+
+$95,007
+
+$131,913
+
+0.72
+
+Office Supplies, Stationery, and Gift (NAICS 4532)
+
+$2,072,986
+
+$518,247
+
+$230,494
+
+2.25
+
+Other Miscellaneous Store Retailers (NAICS 4539)
+
+$576,422
+
+$144,106
+
+$238,067
+
+0.61
+
+Full-Service Restaurants (NAICS 7221)
+
+$5,631,906
+
+$1,407,977
+
+$522,129
+
+2.70
+
+Special Food Services (NAICS 7223)
+
+$861,597
+
+$215,399
+
+$1,096,784
+
+0.20
+
+Source: ESRI, Camoin Associates
+Legend
+Study Area Retail Gap: Equals sales leakage in Study Area for industry group.
+25% Recapture Rate : Equals 25% of the Retail Gap.
+# of Potential Businesses : Potential recapture divided by National Avg Sales.
+National Avg Sales : Equals average sale per store of indicated type in USA.
+
+Camoin Associates
+
+P a g e | 13
+
+
