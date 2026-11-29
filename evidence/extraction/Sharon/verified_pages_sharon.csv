@@ -9,3 +9,4 @@
 268.pdf,1,pdftotext,Sharon,11/28/26,,0,usable as is,
 756.pdf,1,pdftotext,Sharon,11/28/26,,0,usable as is,
 905.pdf,1,pdftotext,Sharon,11/28/26,,0,usable as is,
+1109.pdf,5,tesseract,Sharon,11/28/26,,1,usable with fixes,Right-hand columns corrected; see errors_sharon.csv.

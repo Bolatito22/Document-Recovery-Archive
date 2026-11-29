@@ -1,7 +1,7 @@
 verification_id,run_id,page_number,verification_method,verified_by,verified_on,result,error_categories,observed_errors,sample_excerpt,uncertainty_notes
 1,1,1,"Full-page comparison of extracted text with the rendered page; suspected errors pre-flagged by Claude, each confirmed or rejected by the reviewer",Sharon,11/28/26,accurate,,,,
-2,3,1,"Full-page comparison of extracted text with the rendered page; suspected errors pre-flagged by Claude, each confirmed or rejected by the reviewer",Sharon,11/28/26,minor_errors,misread characters (numeric); noise (header stamp),2 errors (0 change meaning); details in errors_sharon.csv,,
-3,5,1,"Full-page comparison of extracted text with the rendered page; suspected errors pre-flagged by Claude, each confirmed or rejected by the reviewer",Sharon,11/28/26,accurate,,,,
+2,3,1,"Full-page comparison of extracted text with the rendered page; suspected errors pre-flagged by Claude, each confirmed or rejected by the reviewer",Sharon,11/28/26,minor_errors,character misread; stamp/image text,2 errors (0 change meaning); details in errors_sharon.csv,,
+3,5,5,"Full-page comparison of extracted text with the rendered page; suspected errors pre-flagged by Claude, each confirmed or rejected by the reviewer",Sharon,11/28/26,minor_errors,character misread,1 errors (0 change meaning); details in errors_sharon.csv,,Right-hand columns corrected; see errors_sharon.csv.
 4,7,1,"Full-page comparison of extracted text with the rendered page; suspected errors pre-flagged by Claude, each confirmed or rejected by the reviewer",Sharon,11/28/26,accurate,,,,
 5,9,1,"Full-page comparison of extracted text with the rendered page; suspected errors pre-flagged by Claude, each confirmed or rejected by the reviewer",Sharon,11/28/26,accurate,,,,
 6,10,1,"Full-page comparison of extracted text with the rendered page; suspected errors pre-flagged by Claude, each confirmed or rejected by the reviewer",Sharon,11/28/26,accurate,,,,
