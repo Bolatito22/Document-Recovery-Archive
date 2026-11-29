@@ -37,29 +37,41 @@ Group project for ENGL 5290 (Content Strategy).
 
 **Tools.** Poppler (`pdfinfo`, `pdftotext`, `pdftoppm`; 22.02.0 for Nina's runs, 24.02.0 for Tito's), Tesseract (4.1.1 for Nina, 5.3.4 for Tito), SQLite and Python 3. Exact commands and versions are in each `extraction_log.csv`. Because versions differ, OCR output may differ slightly between members.
 
-## Findings so far
+## Findings
 
-These counts cover the 20 files reviewed by Nina and Tito.
+These counts cover all 30 sampled files (10 per reviewer) and 25 hand-verified pages. Archive-level counts come from the metadata of all 718 files.
 
-- **Archive level (all 718 files):** 140 have no fonts and so no text layer, and 132 of them are stored rotated 270 degrees. 231 have no embedded title, and one title appears on 124 files, which suggests titles inherited from Word templates. 38 files belong to 18 groups of byte-identical duplicates. 12 files contain XFA forms.
-- **Metadata is unreliable evidence (20 files):** the embedded title was missing for 12 files and inconsistent with the content for 5; the author was missing for 15. The embedded date matched the content for 12 files. A batch of 29 files shares the embedded date 2023-10-08, so that date records a re-save, not when the document was made.
-- **Duplicates outside the sample:** 8.pdf is byte-identical to 12.pdf, so sampling alone would not have found every duplicate pair.
-- **Text layer:** 7 of the 20 files have no text layer and need OCR. 13 have a text layer.
-- **Extraction quality (15 verified pages):**
-  - pdftotext: 5 pages usable as is and 4 usable with fixes. Errors were mostly reading order, with forms and tables scrambled (for example, column headings split from their tables).
-  - Tesseract: 4 pages usable with fixes and 2 unusable (a color-coded recycling calendar and a bold event poster). Most Tesseract errors were misread characters, such as "L5 October 2018" for "15 October 2018" and "8168-22" for "§168-22". 19 of its 34 recorded errors changed meaning, against 4 of 21 for pdftotext.
+- **Archive level (all 718 files):** 140 have no fonts and so no text layer, and 132 of them are stored rotated 270 degrees. 231 have no embedded title, and one title appears on 124 files, which suggests titles inherited from Word templates. 38 files belong to 18 groups of byte-identical duplicates. 12 files contain XFA forms. A batch of 29 files shares the embedded creation date 2023-10-08, so for those files that date records a re-save, not when the document was made.
+- **Contents (30 files):** notices (6), forms (5), minutes (4), agendas, budgets, plans and reports (3 each), applications (2) and a map (1). Some documents come from outside the village, such as a New York State birth-record application and an EPA report.
+- **Metadata is unreliable evidence (30 files):** the embedded title was missing for 13 files and inconsistent with the content for 5 (reliable for 12). The author was missing for 25, inconsistent for 2 and reliable for 1. The embedded date matched the content for 19, was inconsistent for 4, missing for 4, and could not be checked for 3 because the document gives no date.
+- **Duplicates outside the sample:** 8.pdf is byte-identical to 12.pdf, 70.pdf to 69.pdf and 1109.pdf to 1110.pdf, so sampling alone would not have found every duplicate.
+- **Text layer (30 files):** 10 have no text layer, 2 have a partial one (55.pdf, a 198-page plan, and 65.pdf, a map whose labels extract as fragments), and 18 have a usable text layer. 11 need OCR.
+- **Extraction quality (25 verified pages):**
+  - pdftotext (15 pages): 11 usable as is and 4 usable with fixes. 4 of its 21 recorded errors changed meaning. Errors were mostly reading order, with forms and tables scrambled (for example, column headings split from their tables).
+  - Tesseract (10 pages): 3 usable as is, 5 usable with fixes and 2 unusable (a color-coded recycling calendar and a bold event poster). 19 of its 37 recorded errors changed meaning. Most were misread characters or missing text, such as "L5 October 2018" for "15 October 2018", "8168-22" for "§168-22" and "14%" for "1.4%".
   - Tesseract's reported word confidence stayed above 90 on pages with meaning-changing errors, so confidence scores do not flag these errors. Text from scans needs human checking before it is relied on.
-
-**[To complete after Sharon's files are added: update the counts above, add findings on very long documents and the remaining forms, and state denominators for all 30 files.]**
+  - Results varied across similar budget scans: page 1 of 940.pdf had 9 errors (6 changing meaning), 1007.pdf had 2 minor errors and 1109.pdf had none. Scan quality, the Tesseract version (4.1.1 or 5.3.4) and how strictly each reviewer counted may all play a part, so these error counts are indicative only.
+- **Very long documents:** six sampled files have 33 pages or more (1109, 1007, 885, 33, 940 and 55). Four are scans with no text layer, three of them budgets of 33 to 43 pages. 55.pdf has 198 pages and a partial text layer (about 35,000 words), so some of its pages need OCR. Verification covered one or two pages of each.
+- **Forms:** the four XFA forms in the sample (3, 56, 59 and 63) extracted with correct wording through pdftotext, because they carry a static text layer. Their problems were reading order and the format itself: XFA with JavaScript is an obsolete form technology, and 3.pdf already makes Poppler report an error.
 
 ## Preservation and governance recommendations
 
-**[To be written by the team after the findings are complete. See `docs/leadership_memo_template.md` for the outline.]**
+Each recommendation follows from the findings above. Owners are suggestions for the organization to confirm.
+
+| Priority | Action | Evidence | Suggested owner |
+| --- | --- | --- | --- |
+| Immediate | Keep the original PDFs unchanged and read-only. Keep the SHA-256 baseline in `metadata_full.csv` and recheck it each year. | Originals were the only reliable source during the audit. | Records lead in the clerk's office |
+| Immediate | Resolve the duplicate groups: keep one copy of each and log which files were removed. | 38 files in 18 byte-identical groups. | Records lead |
+| Near term | Adopt a naming and metadata standard: filenames such as `2018-10-15_trustees_minutes.pdf`, and a required title, content date, issuing office and document type, entered by staff and checked at intake. | Numeric filenames; titles missing for 13 and wrong for 5 of 30; authors missing for 25; 29 files share one re-save date. | Clerk's office |
+| Near term | Classify documents by type and office with a short shared list, such as the one used in the inventory. | Document type exists nowhere in the metadata. | Clerk's office |
+| Staged | Make searchable PDF/A copies of scans with OCR, linked to their originals. Have a person check figures in budgets and legal records. Add a short text description to calendars, posters and maps. | 10 of 30 files have no text layer; 19 of 37 Tesseract errors changed meaning; confidence scores missed them. | Records lead, with department staff for checking |
+| Staged | Convert XFA forms to flat copies and keep the originals. | 12 XFA files archive-wide; one already causes a Poppler error. | Records lead |
+| Ongoing | Check new documents against the standard when they are added, and review the archive once a year. | Problems span 2005 to 2023, so they come from everyday practice. | Clerk's office |
 
 ## Limitations
 
 - The sample is purposive, not random, so it does not support population estimates.
 - Verification covers one page (or two) per document, not whole documents.
+- Reviewers may have counted errors with different strictness, and two Tesseract versions were used, so error counts are indicative.
 - The text-layer check on the full archive covers pages 1 to 3 only.
 - Document type is not in the metadata and was coded by hand for the sample only.
-- OCR was run with different Tesseract versions by different members.
