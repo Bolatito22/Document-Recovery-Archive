@@ -1,1 +1,11 @@
 ﻿doc_id,page,method,verified_by,verified_date,words_on_page,error_count,overall_quality,notes
+1007.pdf,1,tesseract,Sharon,11/28/26,,2,fair,
+1008.pdf,1,pdftotext,Sharon,11/28/26,,0,good,
+1109.pdf,1,tesseract,Sharon,11/28/26,,0,good,
+45.pdf,1,tesseract,Sharon,11/28/26,,0,good,
+55.pdf,1,tesseract,Sharon,11/28/26,,0,good,
+63.pdf,1,pdftotext,Sharon,11/28/26,,0,good,
+201.pdf,1,pdftotext,Sharon,11/28/26,,0,good,
+268.pdf,1,pdftotext,Sharon,11/28/26,,0,good,
+756.pdf,1,pdftotext,Sharon,11/28/26,,0,good,
+905.pdf,1,pdftotext,Sharon,11/28/26,,0,good,
