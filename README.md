@@ -6,7 +6,7 @@ Group project for ENGL 5290 (Content Strategy).
 
 ## Team and scope
 
-- **Team:** Nina, Sharon and Tito. Each member was assigned 10 of the 30 sample files, ran the extraction and OCR on them, and verified pages by hand. Everyone contributed to the sampling, database, scripts and documentation, as the Git history shows.
+- **Team:** Nina, Sharon and Tito. Each member was assigned 10 of the 30 sample files, ran the extraction and OCR on them, and verified pages by hand. Everyone contributed to the sampling, database, scripts, and documentation, as the Git history shows.
 - **Archive:** 718 PDFs (6,078 pages) of village records: agendas, minutes, notices, forms, plans, reports, budgets and a map.
 - **Date range:** embedded creation dates run from 2005 to 2023, with most files from 2014 to 2023. One file has no creation date.
 - **Sample:** 30 files chosen by a stratified, maximum-variation method (see `docs/sampling.md`). The sample deliberately over-represents unusual files, so its percentages describe the sample only, not all 718 files.
@@ -35,13 +35,13 @@ Group project for ENGL 5290 (Content Strategy).
 
 **Use of AI.** Strata and quotas were proposed with help from Claude (an LLM) and agreed by the team. Likely extraction errors were pre-flagged by Claude, and a human reviewer then checked each one against the original PDF, added errors found independently, and confirmed or rejected the rest.
 
-**Tools.** Poppler (`pdfinfo`, `pdftotext`, `pdftoppm`; 22.02.0 for Nina's runs, 24.02.0 for Tito's), Tesseract (4.1.1 for Nina, 5.3.4 for Tito), SQLite and Python 3. Exact commands and versions are in each `extraction_log.csv`. Because versions differ, OCR output may differ slightly between members.
+**Tools.** Poppler (pdfinfo, pdftotext, pdftoppm; 22.02.0 for Nina’s runs, 24.02.0 for Tito’s; pdftotext 24.02.0 for Sharon’s runs), Tesseract (4.1.1 for Nina, 5.3.4 for Tito and Sharon), SQLite and Python 3. Exact commands and versions are in each extraction_log.csv. Because versions differ, OCR output may differ slightly between members.
 
 ## Findings
 
 These counts cover all 30 sampled files (10 per reviewer) and 25 hand-verified pages. Archive-level counts come from the metadata of all 718 files.
 
-- **Archive level (all 718 files):** 140 have no fonts and so no text layer, and 132 of them are stored rotated 270 degrees. 231 have no embedded title, and one title appears on 124 files, which suggests titles inherited from Word templates. 38 files belong to 18 groups of byte-identical duplicates. 12 files contain XFA forms. A batch of 29 files shares the embedded creation date 2023-10-08, so for those files that date records a re-save, not when the document was made.
+- **Archive level (all 718 files):** 140 have no fonts and so no text layer, and 132 of them are stored rotated 270 degrees. 231 have no embedded title, and one title appears across 124 files, suggesting titles inherited from Word templates. 38 files belong to 18 groups of byte-identical duplicates. 12 files contain XFA forms. A batch of 29 files shares the embedded creation date 2023-10-08, so for those files that date records a re-save, not when the document was made.
 - **Contents (30 files):** notices (6), forms (5), minutes (4), agendas, budgets, plans and reports (3 each), applications (2) and a map (1). Some documents come from outside the village, such as a New York State birth-record application and an EPA report.
 - **Metadata is unreliable evidence (30 files):** the embedded title was missing for 13 files and inconsistent with the content for 5 (reliable for 12). The author was missing for 25, inconsistent for 2 and reliable for 1. The embedded date matched the content for 19, was inconsistent for 4, missing for 4, and could not be checked for 3 because the document gives no date.
 - **Duplicates outside the sample:** 8.pdf is byte-identical to 12.pdf, 70.pdf to 69.pdf and 1109.pdf to 1110.pdf, so sampling alone would not have found every duplicate.
